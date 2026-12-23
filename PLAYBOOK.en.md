@@ -41,7 +41,7 @@ Agência/
 
 Choose two or three clients. For one month, have each person log the month, client, step, hours, and number of pieces produced. If two people work on the same step, combine their hours in one row. Use the same step names every time.
 
-**Check:** Paste the data into the Hours tab of the [team desk](https://inematds.github.io/cliente-no-tom/kit/mesa/?l=en). If you enter only one month, it will ask for two. Make sure it recognizes every row.
+**Check:** Paste the data into the Hours tab of the [team desk](https://linnoff88-dev.github.io/arckhe-cliente-no-tom/kit/mesa/?l=en). If you enter only one month, it will ask for two. Make sure it recognizes every row.
 
 ### Step 2: Gather material for one client · 🧠 you
 

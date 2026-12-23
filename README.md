@@ -1,6 +1,6 @@
 # 🎙️ Cliente no Tom
 
-[![Cliente no Tom: vários clientes, cada um com a sua voz](guia/assets/banner.jpg)](https://inematds.github.io/cliente-no-tom/guia/)
+[![Cliente no Tom: vários clientes, cada um com a sua voz](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-cliente-no-tom/guia/)
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
@@ -10,15 +10,15 @@ Um kit gratuito para agência pequena ou social media que atende vários cliente
 
 ## 📖 Guia de uso
 
-Guia completo (landing + passo a passo): **https://inematds.github.io/cliente-no-tom/guia/**
+Guia completo (landing + passo a passo): **https://linnoff88-dev.github.io/arckhe-cliente-no-tom/guia/**
 
-Mesa da equipe, com cada texto e botão de copiar: **https://inematds.github.io/cliente-no-tom/kit/mesa/**
+Mesa da equipe, com cada texto e botão de copiar: **https://linnoff88-dev.github.io/arckhe-cliente-no-tom/kit/mesa/**
 
 ## Três visões
 
 | Visão | Onde | Para quê |
 |---|---|---|
-| **Roadmap (trilha)** | [o guia](https://inematds.github.io/cliente-no-tom/guia/) | entender o processo e decidir se serve para você |
+| **Roadmap (trilha)** | [o guia](https://linnoff88-dev.github.io/arckhe-cliente-no-tom/guia/) | entender o processo e decidir se serve para você |
 | **Playbook** | [PLAYBOOK.md](PLAYBOOK.md) | do primeiro dossiê ao segundo mês medido |
 | **Kit** | a pasta [kit/](kit/) | dossiê-modelo, textos das etapas, folha da equipe e mesa |
 
@@ -53,7 +53,7 @@ Com três clientes fictícios: 45 de 45 legendas com defeito plantado rejeitadas
 Não há instalação. Para usar sem internet, baixe o repositório e abra `kit/mesa/index.html` com dois cliques:
 
 ```bash
-git clone https://github.com/inematds/cliente-no-tom
+git clone https://github.com/linnoff88-dev/arckhe-cliente-no-tom
 ```
 
 A mesa é HTML e JavaScript puros, sem dependência e sem servidor. Nada do que é colado nela sai do navegador.

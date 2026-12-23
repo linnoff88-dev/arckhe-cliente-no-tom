@@ -1,6 +1,6 @@
 # 🎙️ Cliente no Tom (Getting Each Client’s Voice Right)
 
-[![Cliente no Tom: several clients, each with their own voice](guia/assets/banner-en.jpg)](https://inematds.github.io/cliente-no-tom/guia/en/)
+[![Cliente no Tom: several clients, each with their own voice](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-cliente-no-tom/guia/en/)
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
@@ -10,15 +10,15 @@ A free kit for small agencies and social media managers who use Claude to work w
 
 ## 📖 User guide
 
-Full guide (landing page and walkthrough) at **https://inematds.github.io/cliente-no-tom/guia/en/**
+Full guide (landing page and walkthrough) at **https://linnoff88-dev.github.io/arckhe-cliente-no-tom/guia/en/**
 
-Team desk, with a copy button for each prompt, at **https://inematds.github.io/cliente-no-tom/kit/mesa/?l=en**
+Team desk, with a copy button for each prompt, at **https://linnoff88-dev.github.io/arckhe-cliente-no-tom/kit/mesa/?l=en**
 
 ## Three views
 
 | View | Where | Purpose |
 |---|---|---|
-| **Roadmap (learning path)** | [the guide](https://inematds.github.io/cliente-no-tom/guia/en/) | understand the process and decide if it fits your work |
+| **Roadmap (learning path)** | [the guide](https://linnoff88-dev.github.io/arckhe-cliente-no-tom/guia/en/) | understand the process and decide if it fits your work |
 | **Playbook** | [PLAYBOOK.md](PLAYBOOK.en.md) | go from your first client file to your second month of tracking |
 | **Kit** | the [kit/](kit/) folder | client file template, prompts for each step, team reference sheet, and team desk |
 
@@ -53,7 +53,7 @@ With three fictional clients, the correct rule flagged and rejected 45 out of 45
 No installation is required. For offline use, download the repository and double-click `kit/mesa/index.html`.
 
 ```bash
-git clone https://github.com/inematds/cliente-no-tom
+git clone https://github.com/linnoff88-dev/arckhe-cliente-no-tom
 ```
 
 The team desk uses plain HTML and JavaScript, with no dependencies or server. Everything you paste into it stays in your browser.

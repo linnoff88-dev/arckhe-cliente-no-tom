@@ -39,7 +39,7 @@ Agência/
 
 Elige dos o tres clientes. Durante un mes, cada persona registra el mes, el cliente, la etapa, las horas y cuántas piezas produjo. Si dos personas trabajan en la misma etapa, suma sus horas en una sola fila. Usa siempre los mismos nombres para las etapas.
 
-**Verifica:** pega los datos en la pestaña Horas de la [mesa del equipo](https://inematds.github.io/cliente-no-tom/kit/mesa/?l=es). Si solo hay un mes, la mesa te avisa que necesita dos. Asegúrate de que la mesa reconozca todas las filas.
+**Verifica:** pega los datos en la pestaña Horas de la [mesa del equipo](https://linnoff88-dev.github.io/arckhe-cliente-no-tom/kit/mesa/?l=es). Si solo hay un mes, la mesa te avisa que necesita dos. Asegúrate de que la mesa reconozca todas las filas.
 
 ### Paso 2: reunir el material de un cliente · 🧠 tú
 

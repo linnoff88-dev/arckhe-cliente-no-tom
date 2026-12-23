@@ -1,5 +1,5 @@
 __pycache__/
 *.codex.log
-guia/assets/*.png
+guia/assets/# *.png
 bancada/bruto/
 node_modules/

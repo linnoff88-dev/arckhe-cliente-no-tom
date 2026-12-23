@@ -1,6 +1,6 @@
 # 🎙️ Cliente no Tom (cada cliente con su propia voz)
 
-[![Cliente no Tom: varios clientes, cada uno con su propia voz](guia/assets/banner-es.jpg)](https://inematds.github.io/cliente-no-tom/guia/es/)
+[![Cliente no Tom: varios clientes, cada uno con su propia voz](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-cliente-no-tom/guia/es/)
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
@@ -10,15 +10,15 @@ Un kit gratuito para una agencia pequeña o para quien gestiona las redes social
 
 ## 📖 Guía de uso
 
-Guía completa (página de presentación y paso a paso) en **https://inematds.github.io/cliente-no-tom/guia/es/**
+Guía completa (página de presentación y paso a paso) en **https://linnoff88-dev.github.io/arckhe-cliente-no-tom/guia/es/**
 
-Mesa del equipo, con un botón para copiar cada texto, en **https://inematds.github.io/cliente-no-tom/kit/mesa/?l=es**
+Mesa del equipo, con un botón para copiar cada texto, en **https://linnoff88-dev.github.io/arckhe-cliente-no-tom/kit/mesa/?l=es**
 
 ## Tres perspectivas
 
 | Perspectiva | Dónde | Para qué |
 |---|---|---|
-| **Roadmap (ruta)** | [la guía](https://inematds.github.io/cliente-no-tom/guia/es/) | entender el proceso y decidir si te sirve |
+| **Roadmap (ruta)** | [la guía](https://linnoff88-dev.github.io/arckhe-cliente-no-tom/guia/es/) | entender el proceso y decidir si te sirve |
 | **Playbook** | [PLAYBOOK.md](PLAYBOOK.es.md) | desde la primera ficha hasta el segundo mes de medición |
 | **Kit** | la carpeta [kit/](kit/) | plantilla de ficha, textos de las etapas, hoja del equipo y mesa |
 
@@ -53,7 +53,7 @@ Con tres clientes ficticios, se rechazaron los 45 de 45 textos para publicacione
 Para usar el kit sin conexión, descarga el repositorio y abre `kit/mesa/index.html` con doble clic. No requiere instalación.
 
 ```bash
-git clone https://github.com/inematds/cliente-no-tom
+git clone https://github.com/linnoff88-dev/arckhe-cliente-no-tom
 ```
 
 La mesa usa HTML y JavaScript puros, sin dependencias ni servidor. Todo lo que pegues en ella se queda en el navegador.
